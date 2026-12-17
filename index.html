@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رستوران نفیس | طعم اصیل ایرانی، فرنگی و فست‌فود</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand" aria-label="صفحه اصلی رستوران نفیس">
+          <span class="brand-mark">ن</span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">رستوران نفیس</span>
+            <span class="brand-sub" data-i18n="brand.sub.home">ایرانی · فرنگی · فست‌فود</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="main-nav" aria-label="منوی اصلی">
+          <a href="/index.html" class="nav-link active" data-i18n="nav.home">خانه</a>
+          <a href="/iranian.html" class="nav-link" data-i18n="nav.iranian">منوی ایرانی</a>
+          <a href="/international.html" class="nav-link" data-i18n="nav.international">منوی فرنگی</a>
+          <a href="/fastfood.html" class="nav-link" data-i18n="nav.fastfood">منوی فست‌فود</a>
+          <a href="#reserve" class="nav-link" data-i18n="nav.reserve">رزرو میز</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="lang-toggle"
+            id="lang-toggle"
+            aria-label="Switch language to English"
+          >
+            EN
+          </button>
+          <button type="button" class="tray-trigger" id="open-tray">
+            <span data-i18n="nav.tray">لیست سفارش</span>
+            <span class="tray-badge" id="tray-count">۰</span>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="باز کردن منو"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 data-i18n="hero.title">اصالت سفره ایرانی در کنار طعم‌های مدرن جهان</h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              در رستوران نفیس سه آشپزخانه مستقل با سرآشپزهای تخصصی کنار هم قرار گرفته‌اند؛
+              تا چه هوس کباب زعفرانی و خورشت جاافتاده داشته باشید، چه استیک گریل‌شده یا برگر
+              ذغالی، هر سلیقه‌ای روی یک میز راضی بماند.
+            </p>
+            <div class="hero-actions">
+              <a href="#menus" class="btn btn-primary" data-i18n="hero.cta.menus">مشاهده سه منوی مجزا</a>
+              <a href="#reserve" class="btn btn-outline" data-i18n="hero.cta.reserve">رزرو میز</a>
+            </div>
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-value" data-i18n="hero.meta.hours.val">۱۲:۰۰ تا ۲۳:۳۰</span>
+                <span class="meta-label" data-i18n="hero.meta.hours.lbl">پذیرایی همه‌روزه</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-value" data-i18n="hero.meta.menus.val">۳ منوی تخصصی</span>
+                <span class="meta-label" data-i18n="hero.meta.menus.lbl">ایرانی، فرنگی و فست‌فود</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-value" data-i18n="hero.meta.fresh.val">مواد اولیه روزانه</span>
+                <span class="meta-label" data-i18n="hero.meta.fresh.lbl">گوشت تازه و زعفران قائنات</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stage" data-3d-slot="hero-showcase">
+            <img
+              src="/images/dishes/ir-koobideh.webp?v=3"
+              alt="سرو چلوکباب اصیل ایرانی در رستوران نفیس"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="menus">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" data-i18n="portals.title">سه دنیای طعم در سه صفحه مجزا</h2>
+              <p class="section-desc" data-i18n="portals.desc">
+                هر منو طراحی، دسته‌بندی و حال‌وهوای خاص خودش را دارد. می‌توانید هم‌زمان از هر سه
+                منو غذا انتخاب کنید و مجموع سفارش را یکجا ببینید.
+              </p>
+            </div>
+          </div>
+
+          <div class="portals-grid">
+            <a href="/iranian.html" class="portal-card" data-portal="iranian">
+              <div class="portal-media">
+                <img
+                  src="/images/dishes/ir-koobideh.webp?v=3"
+                  alt="منوی غذاهای ایرانی رستوران نفیس"
+                  loading="lazy"
+                />
+                <span class="portal-count" data-i18n="portal.ir.count">۹ آیتم اصیل</span>
+              </div>
+              <div class="portal-body">
+                <h3 data-i18n="portal.ir.title">منوی ایرانی</h3>
+                <p data-i18n="portal.ir.desc">
+                  کباب‌های ذغالی با زعفران قائنات، خورشت‌های جاافتاده، ته‌چین برشته و پیش‌غذاهای
+                  محلی با عطر و طعم سنتی.
+                </p>
+                <div class="portal-footer">
+                  <span data-i18n="portal.ir.cta">ورود به منوی ایرانی</span>
+                  <span data-portal-arrow>←</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="/international.html" class="portal-card" data-portal="international">
+              <div class="portal-media">
+                <img
+                  src="/images/dishes/int-ribeye.webp?v=3"
+                  alt="منوی غذاهای فرنگی رستوران نفیس"
+                  loading="lazy"
+                />
+                <span class="portal-count" data-i18n="portal.int.count">۸ آیتم بین‌المللی</span>
+              </div>
+              <div class="portal-body">
+                <h3 data-i18n="portal.int.title">منوی فرنگی</h3>
+                <p data-i18n="portal.int.desc">
+                  استیک‌های گریل‌شده، سالمون نروژی، پاستا و ریزوتو با پنیر پارمزان واقعی، سالاد سزار
+                  و تیرامیسو خانگی.
+                </p>
+                <div class="portal-footer">
+                  <span data-i18n="portal.int.cta">ورود به منوی فرنگی</span>
+                  <span data-portal-arrow>←</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="/fastfood.html" class="portal-card" data-portal="fastfood">
+              <div class="portal-media">
+                <img
+                  src="/images/dishes/ff-truffle-burger.webp?v=3"
+                  alt="منوی فست‌فود رستوران نفیس"
+                  loading="lazy"
+                />
+                <span class="portal-count" data-i18n="portal.ff.count">۸ آیتم پرانرژی</span>
+              </div>
+              <div class="portal-body">
+                <h3 data-i18n="portal.ff.title">منوی فست‌فود</h3>
+                <p data-i18n="portal.ff.desc">
+                  برگرهای دست‌ساز ذغالی، پیتزاهای تنوری با خمیر ۴۸ ساعته، فیله سوخاری ترد و
+                  نوشیدنی‌های خنک.
+                </p>
+                <div class="portal-footer">
+                  <span data-i18n="portal.ff.cta">ورود به منوی فست‌فود</span>
+                  <span data-portal-arrow>←</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" data-i18n="featured.title">انتخاب سرآشپز از هر سه منو</h2>
+              <p class="section-desc" data-i18n="featured.desc">
+                محبوب‌ترین غذاهای هر بخش که مهمان‌های نفیس بیشتر از همه سفارش می‌دهند.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-grid" id="featured-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="reviews-header">
+            <div>
+              <h2 class="section-title" data-i18n="reviews.title">تجربه مهمانان و افتخارات نفیس</h2>
+              <p class="section-desc" data-i18n="reviews.desc">
+                رضایت مهمانان ما بهترین نشان کیفیت آشپزخانه‌های سه‌گانه رستوران نفیس است.
+              </p>
+            </div>
+            <div class="rating-summary">
+              <div class="rating-stars" aria-label="امتیاز ۵ ستاره">★★★★★</div>
+              <div class="rating-score" data-i18n="reviews.score">۴.۹ از ۵</div>
+              <div class="rating-sub" data-i18n="reviews.based">بر اساس ۳۴۰+ نظر تأییدشده مهمانان</div>
+            </div>
+          </div>
+
+          <div class="accolades-row">
+            <span class="accolade-pill">✦ <span data-i18n="accolade.1">برگزیده کیفیت مواد اولیه ۱۴۰۵</span></span>
+            <span class="accolade-pill">✦ <span data-i18n="accolade.2">استاندارد میزبانی ۵ ستاره</span></span>
+            <span class="accolade-pill">✦ <span data-i18n="accolade.3">تضمین تازگی روزانه</span></span>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" data-i18n="rev.1.quote">
+                «شیشلیک و کوبیده نفیس دقیقاً همان عطر زعفران و ذغال اصیل را داشت. برخورد پرسنل و
+                چیدمان میزها هم واقعاً در سطح رستوران‌های ۵ ستاره بود.»
+              </p>
+              <div class="review-author">
+                <strong data-i18n="rev.1.author">مهسا کریمی</strong>
+                <span data-i18n="rev.1.meta">مهمان سالن اصلی · سفارش شیشلیک شاندیز</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" data-i18n="rev.2.quote">
+                «بهترین نکته‌اش این است که برای جمع خانوادگی، هم استیک ریب‌آی بی‌نظیر دارد هم
+                قورمه‌سبزی جاافتاده و هم پیتزای تنوری برای بچه‌ها.»
+              </p>
+              <div class="review-author">
+                <strong data-i18n="rev.2.author">امیررضا تهرانی</strong>
+                <span data-i18n="rev.2.meta">مهمان اتاق VIP · سفارش استیک ریب‌آی</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" data-i18n="rev.3.quote">
+                «ریزوتو قارچ و تیرامیسو خانگی فوق‌العاده بودند. نورپردازی فضا، آرامش موسیقی و سرعت
+                سرویس‌دهی باعث شد مشتری ثابت نفیس شویم.»
+              </p>
+              <div class="review-author">
+                <strong data-i18n="rev.3.author">نگار شریفی</strong>
+                <span data-i18n="rev.3.meta">مهمان تراس سرپوشیده · سفارش ریزوتو و تیرامیسو</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="reserve">
+        <div class="container reserve-grid">
+          <div>
+            <h2 class="section-title" data-i18n="reserve.title">رزرو میز در رستوران نفیس</h2>
+            <p class="section-desc" data-i18n="reserve.desc">
+              برای دورهمی‌های خانوادگی، قرارهای کاری یا شام دونفره می‌توانید از قبل میز دلخواهتان
+              را در سالن اصلی، تراس سرپوشیده یا اتاق VIP رزرو کنید.
+            </p>
+
+            <div class="info-list">
+              <div class="info-row">
+                <strong data-i18n="reserve.addr.lbl">نشانی</strong>
+                <span data-i18n="reserve.addr.val">تهران، بلوار فرشته، نبش خیابان نیلوفر، پلاک ۲۴، عمارت نفیس</span>
+              </div>
+              <div class="info-row">
+                <strong data-i18n="reserve.hours.lbl">ساعت پذیرش</strong>
+                <span data-i18n="reserve.hours.val">همه‌روزه از ۱۲:۰۰ ظهر تا ۲۳:۳۰ شب (ناهار، عصرانه و شام)</span>
+              </div>
+              <div class="info-row">
+                <strong data-i18n="reserve.phone.lbl">تلفن رزرو و هماهنگی</strong>
+                <span data-i18n="reserve.phone.val">۰۲۱-۲۲۶۵۴۸۹۰ · ۰۹۱۲-۳۴۵۶۷۸۹</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reserve-card">
+            <form id="reservation-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="res-name" data-i18n="form.name">نام و نام خانوادگی</label>
+                  <input
+                    id="res-name"
+                    name="name"
+                    type="text"
+                    class="form-control"
+                    placeholder="مثلاً سارا احمدی"
+                    data-i18n-placeholder="form.name.ph"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="res-phone" data-i18n="form.phone">شماره تماس</label>
+                  <input
+                    id="res-phone"
+                    name="phone"
+                    type="tel"
+                    class="form-control"
+                    placeholder="۰۹۱۲۱۲۳۴۵۶۷"
+                    data-i18n-placeholder="form.phone.ph"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="res-date" data-i18n="form.date">تاریخ</label>
+                  <input id="res-date" name="date" type="date" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="res-time" data-i18n="form.time">ساعت حضور</label>
+                  <select id="res-time" name="time" class="form-control">
+                    <option value="۱۳:۰۰" data-i18n="opt.t1">۱۳:۰۰ (ناهار)</option>
+                    <option value="۱۴:۳۰" data-i18n="opt.t2">۱۴:۳۰ (ناهار)</option>
+                    <option value="۱۹:۳۰" data-i18n="opt.t3">۱۹:۳۰ (شام)</option>
+                    <option value="۲۰:۳۰" selected data-i18n="opt.t4">۲۰:۳۰ (شام)</option>
+                    <option value="۲۱:۳۰" data-i18n="opt.t5">۲۱:۳۰ (شام)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="res-guests" data-i18n="form.guests">تعداد نفرات</label>
+                  <select id="res-guests" name="guests" class="form-control">
+                    <option value="۲" data-i18n="opt.g2">۲ نفر</option>
+                    <option value="۴" selected data-i18n="opt.g4">۴ نفر</option>
+                    <option value="۶" data-i18n="opt.g6">۶ نفر</option>
+                    <option value="۸" data-i18n="opt.g8">۸ نفر</option>
+                    <option value="۱۰+" data-i18n="opt.g10">۱۰ نفر به بالا</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="res-area" data-i18n="form.area">فضای دلخواه</label>
+                  <select id="res-area" name="area" class="form-control">
+                    <option value="سالن اصلی" data-i18n="opt.a1">سالن اصلی</option>
+                    <option value="تراس سرپوشیده" data-i18n="opt.a2">تراس سرپوشیده</option>
+                    <option value="اتاق VIP" data-i18n="opt.a3">اتاق VIP خانوادگی</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <button type="submit" class="btn btn-primary" data-i18n="form.submit">ثبت درخواست رزرو میز</button>
+                </div>
+              </div>
+              <div class="reserve-feedback" id="reserve-feedback" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="brand" style="margin-bottom: 0.75rem">
+              <span class="brand-mark">ن</span>
+              <span class="brand-text">
+                <span class="brand-name" data-i18n="brand.name">رستوران نفیس</span>
+                <span class="brand-sub" data-i18n="brand.sub.footer">تجربه اصیل و امروزی</span>
+              </span>
+            </div>
+            <p class="section-desc" style="font-size: 0.86rem" data-i18n="footer.about">
+              وب‌سایت سه‌بعدی و تعاملی رستوران نفیس، مجهز به ویترین تعاملی، نمایشگر لوکس غذاها و
+              سه منوی مجزا با هویت سرمه‌ای و طلایی.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-i18n="footer.menus">منوهای مجزا</h4>
+            <ul class="footer-links">
+              <li><a href="/iranian.html" data-i18n="footer.ir">منوی غذاهای ایرانی</a></li>
+              <li><a href="/international.html" data-i18n="footer.int">منوی غذاهای فرنگی</a></li>
+              <li><a href="/fastfood.html" data-i18n="footer.ff">منوی فست‌فود</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-i18n="footer.quick">دسترسی سریع</h4>
+            <ul class="footer-links">
+              <li><a href="/index.html" data-i18n="footer.home">صفحه اصلی</a></li>
+              <li><a href="#reserve" data-i18n="footer.reserve">رزرو آنلاین میز</a></li>
+              <li><a href="#menus" data-i18n="footer.choose">انتخاب منو</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span data-i18n="footer.copy">© رستوران نفیس — تمامی حقوق محفوظ است.</span>
+          <span data-i18n="footer.credit">طراحی‌شده با هویت سرمه‌ای و طلایی و تجربه تعاملی لوکس</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Order Calculator Drawer -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="order-drawer" id="order-drawer" aria-label="لیست محاسبه سفارش">
+      <div class="drawer-header">
+        <h2 data-i18n="drawer.title">لیست انتخاب سفارش</h2>
+        <button type="button" class="icon-btn" id="close-tray" aria-label="بستن">✕</button>
+      </div>
+      <div class="drawer-body" id="drawer-items"></div>
+      <div class="drawer-footer">
+        <div class="summary-row">
+          <span data-i18n="drawer.subtotal">جمع غذاها</span>
+          <span id="drawer-subtotal">۰ تومان</span>
+        </div>
+        <div class="summary-row">
+          <span data-i18n="drawer.tax">مالیات بر ارزش افزوده (۹٪)</span>
+          <span id="drawer-tax">۰ تومان</span>
+        </div>
+        <div class="summary-row total">
+          <span data-i18n="drawer.total">مبلغ قابل پرداخت</span>
+          <span id="drawer-total">۰ تومان</span>
+        </div>
+        <div class="drawer-share-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="drawer-copy" data-i18n="drawer.copy">
+            کپی پیش‌فاکتور
+          </button>
+          <button type="button" class="btn btn-whatsapp btn-sm" id="drawer-whatsapp" data-i18n="drawer.whatsapp">
+            ارسال در واتساپ
+          </button>
+        </div>
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-primary" id="drawer-confirm" data-i18n="drawer.confirm">
+            ثبت پیش‌سفارش (نمونه)
+          </button>
+          <button type="button" class="btn btn-outline" id="drawer-clear" data-i18n="drawer.clear">پاک کردن</button>
+        </div>
+      </div>
+    </aside>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
