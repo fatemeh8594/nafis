@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منوی ایرانی | رستوران نفیس</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body data-theme="iranian" data-menu-page="iranian">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand" aria-label="صفحه اصلی رستوران نفیس">
+          <span class="brand-mark">ن</span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">رستوران نفیس</span>
+            <span class="brand-sub" data-i18n="brand.sub.iranian">آشپزخانه اصیل ایرانی</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="main-nav" aria-label="منوی اصلی">
+          <a href="/index.html" class="nav-link" data-i18n="nav.home">خانه</a>
+          <a href="/iranian.html" class="nav-link active" data-i18n="nav.iranian">منوی ایرانی</a>
+          <a href="/international.html" class="nav-link" data-i18n="nav.international">منوی فرنگی</a>
+          <a href="/fastfood.html" class="nav-link" data-i18n="nav.fastfood">منوی فست‌فود</a>
+          <a href="/index.html#reserve" class="nav-link" data-i18n="nav.reserve">رزرو میز</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="lang-toggle"
+            id="lang-toggle"
+            aria-label="Switch language to English"
+          >
+            EN
+          </button>
+          <button type="button" class="tray-trigger" id="open-tray">
+            <span data-i18n="nav.tray">لیست سفارش</span>
+            <span class="tray-badge" id="tray-count">۰</span>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="باز کردن منو"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="menu-hero">
+        <div class="container menu-hero-inner">
+          <div>
+            <h1 data-i18n="menu.ir.title">منوی غذاهای ایرانی نفیس</h1>
+            <p data-i18n="menu.ir.desc">
+              طعم اصیل کباب‌های ذغالی، خورشت‌های جاافتاده با سبزی تازه و برنج ایرانی اعلا — طبخ‌شده
+              با زعفران قائنات و کره محلی.
+            </p>
+          </div>
+          <div class="menu-switcher">
+            <a href="/international.html" class="btn btn-outline btn-sm" data-i18n="switch.toInt">رفتن به منوی فرنگی</a>
+            <a href="/fastfood.html" class="btn btn-outline btn-sm" data-i18n="switch.toFf">رفتن به منوی فست‌فود</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-controls" aria-label="فیلتر و جستجوی منوی ایرانی">
+        <div class="container">
+          <div class="controls-bar">
+            <div class="filter-pills" id="category-pills"></div>
+            <div class="search-wrap">
+              <input
+                type="search"
+                id="menu-search"
+                class="search-input"
+                placeholder="جستجو در منوی ایرانی (مثلاً کوبیده، فسنجان...)"
+                data-i18n-placeholder="menu.ir.search"
+                aria-label="جستجو در منوی ایرانی"
+              />
+              <span class="search-icon" aria-hidden="true">⌕</span>
+            </div>
+          </div>
+
+          <div class="tag-filter-row">
+            <div class="tag-checks" id="tag-filters">
+              <button type="button" class="tag-chip" data-tag-filter="پرفروش" data-i18n="tag.bestseller">پرفروش‌ها</button>
+              <button type="button" class="tag-chip" data-tag-filter="پیشنهاد سرآشپز" data-i18n="tag.chef">
+                پیشنهاد سرآشپز
+              </button>
+              <button type="button" class="tag-chip" data-tag-filter="گیاهی" data-i18n="tag.veg">گیاهی</button>
+            </div>
+            <span class="results-count" id="results-count"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="menu-grid" id="menu-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="border-top: none; padding-top: 0">
+          <span data-i18n="footer.sub.ir">رستوران نفیس — منوی تخصصی غذاهای ایرانی</span>
+          <a href="/index.html" style="color: var(--accent)" data-i18n="footer.back">بازگشت به صفحه اصلی</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="order-drawer" id="order-drawer" aria-label="لیست محاسبه سفارش">
+      <div class="drawer-header">
+        <h2 data-i18n="drawer.title">لیست انتخاب سفارش</h2>
+        <button type="button" class="icon-btn" id="close-tray" aria-label="بستن">✕</button>
+      </div>
+      <div class="drawer-body" id="drawer-items"></div>
+      <div class="drawer-footer">
+        <div class="summary-row">
+          <span data-i18n="drawer.subtotal">جمع غذاها</span>
+          <span id="drawer-subtotal">۰ تومان</span>
+        </div>
+        <div class="summary-row">
+          <span data-i18n="drawer.tax">مالیات بر ارزش افزوده (۹٪)</span>
+          <span id="drawer-tax">۰ تومان</span>
+        </div>
+        <div class="summary-row total">
+          <span data-i18n="drawer.total">مبلغ قابل پرداخت</span>
+          <span id="drawer-total">۰ تومان</span>
+        </div>
+        <div class="drawer-share-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="drawer-copy" data-i18n="drawer.copy">
+            کپی پیش‌فاکتور
+          </button>
+          <button type="button" class="btn btn-whatsapp btn-sm" id="drawer-whatsapp" data-i18n="drawer.whatsapp">
+            ارسال در واتساپ
+          </button>
+        </div>
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-primary" id="drawer-confirm" data-i18n="drawer.confirm">
+            ثبت پیش‌سفارش (نمونه)
+          </button>
+          <button type="button" class="btn btn-outline" id="drawer-clear" data-i18n="drawer.clear">پاک کردن</button>
+        </div>
+      </div>
+    </aside>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
